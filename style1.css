@@ -1,0 +1,321 @@
+/* Navbar personnalisée */
+.navbar-custom {
+    background-color: #f0c8ac; /* brun terre */
+}
+
+/* Bouton "Téléchargez mon CV" */
+.btn-outline-light {
+    border: 1px solid #5C3A21;  /* bordure blanche */
+    color: white;               /* texte blanc */
+    background-color: #5C3A21!important; /* fond marron */
+    padding: 6px 15px;;
+}
+.btn-brown {
+  background-color: #5C3A21; /* ton marron brun terre */
+  color: #fff; /* texte en blanc */
+  border: none; /* pas de contour */
+}
+
+.btn-brown:hover {
+  background-color: #3e2716; /* un marron plus foncé au survol */
+  color: #fff;
+}
+
+.bonjour {
+  color: #080808;       /* noir */
+  font-size: 30px;      /* taille plus grande */
+  font-weight: 600;     /* texte en gras */
+  margin-bottom: 5px;   /* espacement en dessous */
+}
+/* Hero section */
+.name {
+  color: #c7895def;       /* brun terre */
+  font-size: 34px;      /* taille plus grande */
+  font-weight: 700;     /* texte en gras */
+}
+
+/* Optionnel : ajuster les liens de menu */
+.navbar-nav .nav-link {
+    color: white;               /* texte blanc */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #996d3d;             /* couleur au survol */
+}
+
+/* Titre principal centré */
+.about-title {
+  font-size: 36px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Paragraphes */
+.about p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+  color: #000000; /* texte clair sur fond brun */
+}
+
+
+
+/* Image */
+.about img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Section Mes valeurs */
+.valeurs h3 {
+  font-size: 28px;
+  font-weight: 100;
+}
+
+.valeur-item p {
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+/* Responsive pour mobile */
+@media (max-width: 992px) {
+  .about .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about .col-lg-7 {
+    text-align: justify;
+  }
+}
+
+/* Icônes des outils */
+.tool-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.tool-icon:hover {
+  transform: scale(1.2);
+}
+.project img-fluid shadow{
+  width: 50%;        /* prend toute la largeur du conteneur */
+  height: 100x;      /* même hauteur pour toutes les images */
+  object-fit: cover;  /* recadre l'image sans la déformer */
+  border-radius: 8px; /* coins arrondis */
+}
+/* Fond brun principal */
+.bg-brown {
+  background-color: #f0c8ac; /* brun terre que tu avais choisi */
+  color: #fff; /* texte en blanc pour bien contraster */
+}
+/* Section Projets en fond blanc */
+.projets {
+  background-color: #ffffff; /* blanc pur */
+  color: #000; /* texte noir pour la lisibilité */
+}
+
+/* Optionnel : pour que les titres soient bien visibles */
+.projets h2,
+.projets h5,
+.projets p {
+  color: #000;
+}
+#valeurs{
+  background-color: #f0c8ac; /* brun terre */
+  color: #fff; /* texte blanc */
+  width: 100%;
+  height: auto;
+}
+/* Bouton marron plein Voir mes projets */
+.btn-brown {
+  background-color: #5C3A21 !important; /* marron plein */
+  color: #fff !important; /* texte blanc */
+  border: none !important;
+}
+
+.btn-brown:hover {
+  background-color: #f0c8ac !important; /* marron foncé au survol */
+  color: #fff !important;
+}
+
+/* Bouton marron contour (outline) Me contacter */
+.btn-brown-outline {
+  background-color: transparent !important; /* transparent */
+  color: #5C3A21 !important; /* texte marron */
+  border: 2px solid #5C3A21 !important; /* contour marron */
+}
+
+.btn-brown-outline:hover {
+  background-color: #5C3A21 !important; /* devient plein au survol */
+  color: #fff !important; /* texte blanc */
+}
+/* Section outils */
+.text-brown {
+  color: #5C3A21;
+}
+
+.marquee {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #fff; /* fond blanc */
+  padding: 20px 0;
+}
+
+.marquee-content {
+  display: flex;
+  gap: 50px;
+  animation: scroll 20s linear infinite;
+}
+
+.tool-logo {
+  height: 60px; /* ajuste selon tes images */
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.tool-logo:hover {
+  transform: scale(1.2);
+}
+
+/* Animation défilement horizontal */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.contact {
+  background-color: #f8f4f0;
+}
+
+.btn-brown {
+  background-color: #5C3A21;
+  color: #fff;
+}
+
+.btn-brown:hover {
+  background-color: #432915;
+}
+
+.social-logo {
+  height: 40px;
+  width: auto;
+  transition: transform 0.3s;
+}
+
+.social-logo:hover {
+  transform: scale(1.2);
+}
+
+a.text-dark:hover {
+  color: #5C3A21;
+}
+.footer-menu a {
+  color: #000; /* couleur noire */
+  text-decoration: none; /* enlève le soulignement */
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer-menu a:hover {
+  color: #5C3A21; /* marron foncé au survol pour effet */
+  text-decoration: underline;
+}
+
+.progress {
+  height: 25px; /* hauteur des barres */
+  border-radius: 12px;
+  background-color: #e9ecef; /* gris clair pour le fond */
+}
+.progress-bar {
+  font-weight: 500;
+  line-height: 25px; /* centrer le texte verticalement */
+}
+
+.softskills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.softskill-item {
+  background-color: #f8f4f0;
+  color: #5C3A21;
+  padding: 20px 10px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.softskill-item i {
+  font-size: 28px;
+  color: #5C3A21;
+}
+
+/* Animation d’apparition progressive */
+.softskill-item:nth-child(1) { animation-delay: 0.1s; }
+.softskill-item:nth-child(2) { animation-delay: 0.2s; }
+.softskill-item:nth-child(3) { animation-delay: 0.3s; }
+.softskill-item:nth-child(4) { animation-delay: 0.4s; }
+.softskill-item:nth-child(5) { animation-delay: 0.5s; }
+.softskill-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Hover effect */
+.softskill-item:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Animation clé */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.text-center a i {
+  color: #5C3A21; /* icône marron */
+  transition: transform 0.3s, color 0.3s;
+}
+
+.text-center a:hover i {
+  color: #432915; /* marron foncé au survol */
+  transform: scale(1.2);
+}
+.progress-brown {
+  background-color: #5C3A21 !important; /* marron */
+  color: #fff; /* texte à l’intérieur */
+  font-weight: 500;
+}
+
+.progress {
+  height: 25px; /* hauteur des barres */
+  border-radius: 12px;
+  background-color: #e9ecef; /* gris clair pour le fond */
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 25px; /* centrer le texte verticalement */
+}
